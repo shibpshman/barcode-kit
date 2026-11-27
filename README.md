@@ -68,5 +68,8 @@ Edit `theme.py`: organization name, tagline, card wording, three colors, and an 
 
 ## License
 
-Code: MIT. The bundled EB Garamond fonts are under the SIL Open Font License 1.1
-(`assets/fonts/OFL.txt`).
+Copyright (C) 2026 Stephen Hibpshman. This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by the Free Software Foundation, either
+version 3 of the License, or (at your option) any later version (GPL-3.0-or-later). See `LICENSE`.
+
+The bundled EB Garamond fonts are under the SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
