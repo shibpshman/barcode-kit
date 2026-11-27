@@ -1,0 +1,33 @@
+part,group,code,name,detail
+tools,Cutting and sawing,T-0001,Circular saw,7-1/4 in blade
+tools,Cutting and sawing,T-0002,Hand saw,Crosscut
+tools,Cutting and sawing,T-0003,Jigsaw,
+tools,Cutting and sawing,T-0004,Hacksaw,
+tools,Digging and garden,T-0010,Round point shovel,
+tools,Digging and garden,T-0011,Garden rake,
+tools,Digging and garden,T-0012,Post hole digger,
+tools,"Drilling, driving and fastening",T-0020,Cordless drill,Battery and charger in the case
+tools,"Drilling, driving and fastening",T-0021,Impact driver,
+tools,"Drilling, driving and fastening",T-0022,Stud finder,
+tools,Measuring and layout,T-0030,Tape measure,25 ft
+tools,Measuring and layout,T-0031,Level,4 ft
+tools,Measuring and layout,T-0032,Speed square,
+tools,Safety and protection,T-0040,Safety glasses,Training required for power tools
+supplies,Fasteners,S-0001,Drywall screws,"1-5/8 in, box of 100"
+supplies,Fasteners,S-0002,Deck screws,"2-1/2 in, box of 100"
+supplies,Fasteners,S-0003,Wood screws,"#8 x 1-1/4 in, box of 100"
+supplies,Fasteners,S-0004,Common nails,"16d, 1 lb box"
+supplies,Fasteners,S-0005,Finish nails,"6d, 1 lb box"
+supplies,Fasteners,S-0006,Machine bolts,"3/8 x 3 in, bag of 10"
+supplies,Fasteners,S-0007,Hex nuts,"3/8 in, bag of 25"
+supplies,Fasteners,S-0008,Flat washers,"3/8 in, bag of 25"
+supplies,Fasteners,S-0009,Wall anchors,"Plastic, bag of 50"
+supplies,Fasteners,S-0010,Toggle bolts,"1/8 in, bag of 10"
+supplies,Fasteners,S-0011,Cable ties,"8 in, bag of 100"
+supplies,"Adhesives, sealants and tapes",S-0020,Wood glue,8 oz bottle
+supplies,"Adhesives, sealants and tapes",S-0021,Painter's tape,"1.5 in roll"
+supplies,"Adhesives, sealants and tapes",S-0022,Silicone caulk,10 oz tube
+supplies,Finishes,S-0030,Interior primer,1 gallon
+supplies,Finishes,S-0031,Sandpaper,"120 grit, pack of 10"
+supplies,Landscape and garden,S-0040,Potting soil,"1 cu ft bag"
+supplies,Landscape and garden,S-0041,Vegetable seeds,Packet
